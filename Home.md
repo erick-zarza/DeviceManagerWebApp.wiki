@@ -1,0 +1,1 @@
+![AC Device Prototype Image](https://drive.google.com/file/d/1McdBElIUGNMp3i7-SoY-275jwBx2-Vaw/view?usp=sharing)
